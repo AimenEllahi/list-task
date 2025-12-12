@@ -20,6 +20,11 @@ export default defineConfig(({ mode }) => {
             htmlPlugin(mode),
             initPlugin(),
         ],
+        optimizeDeps: {
+            esbuildOptions: {
+                mainFields: ['module', 'main'],
+            },
+        },
     };
 });
 function setEnv(mode) {
